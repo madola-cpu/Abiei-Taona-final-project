@@ -1,0 +1,36 @@
+# Private files and machine-specific paths
+/private/
+/.local/
+.env
+.env.*
+!.env.example
+*.local.yml
+*.local.yaml
+
+# Credentials and private keys
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+
+# Jekyll build output and caches
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+/.bundle/
+/vendor/bundle/
+
+# Editor and operating system files
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+~$*.xlsx
